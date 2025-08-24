@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css"
+    />
+  </head>
+  <body>
+    <div id="main">
+      <div data-scroll data-scroll-speed="-5" id="page1">
+        <nav>
+          <img
+            src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMwAAADACAMAAAB/Pny7AAAAb1BMVEX///8AAAD+/v6tra37+/sEBATW1taGhoYICAikpKSoqKj4+Pj09PTw8PDDw8Pk5OS5ubkqKirQ0NBUVFQhISGSkpJaWlo1NTVMTEwbGxvq6uqzs7NiYmKMjIzc3Nw+Pj6amppwcHB+fn4TExNFRUWJk26ZAAAKAElEQVR4nO2ciZbqKBBAAVETyWbc4xr1/79xqgqirUHbxDYyM9R5y2k7CVyK2oDIeowJwf79AhA95mEcFA/jqngYV8XDuCoexlXxMK6Kh3FVPIyr4mFcFQ/jqngYV8XDuCoexlXxMK6Kh3FVPIyr4mFcFQ/jqngYV8XDuCoexlXxMK6Kh3FV/ucwQgq4WnwcH5tgUogG7TSHkUJKaAaZPi1SYlPy5etbaAbaABb1aRapkEJ+XDMiK6PPW5lg6nBkr+ullWbgygEvBwqb+xAQPVamR35sMsvaeDO4dMD5OCxARapxP18StMe4t+d8CK190mY0TJ/zTaIaTYIGAiofDDk00hEM0Cxm6afsphidgSXoCiZAnE2vTU9/l6Q88QBb6EozfZxq020BJkqh5y8EnyRYMQNr6WMLHcFcZJ5QMPgbT0DxPt8El6d3C9Pn42GBNG36fi+gFxYdFteR6hoGRnGZs78JOPCQfM7BWr4EQ36AH+I2fa8/Wa1XOD7fgtFTjS9y9V46gF6E7Tb8TrqHwaATbHfv2Q04sQy10v8yDDhRmBiT7K25FuWlHpaOYVhNM9SJ6TZtQ6GlOOx5QNGrUxhxCZr3hsM3WcQEa1Qc4tBIJpPNCR3jz2deguaH6xkbDMl4mOLv1cshFMYdJJ4t6s8Cp4bpTJPcok2lKVhan91agnPImlTUWBezZH7i9aeRhz40isdtYKALvbENBf1AcIybqBmm2GFlHRr8ZBbJhq6phWYk281tMNSncfJy6yDFmSKvTc/nnNK+j3ozI8me5pVlgvCy0FPtlykC9hId6gMCaGgu41A2rf1awmDOPyhXuvW77sBc22exwDF9ajxCRsnczKd77fIAsvEmSnkHhuoONVpyi4/GD4LhDheJnnuC9DBF9OD+fsBbbAvdRhcwpiAbHO96winnRZzl+jf/nG10CVZ/BC8TKtSaLs61iTO0DqgXTqPRxIzldWTND6ftwPpYWkJkbBeeNMvNrTQO+21MEUhP0yYBuBWMXm+mHwfH1YMICsqJWH2q4TBAyLd6QyooykSYnkmFIfWjGQCmABfjFiLOzvYQCg7pmOs1sJsW4e9uu7g3FQ0DahmlWhmkGaY+m84Ina+YNAO6KtFybDDw2bkX3c8TUkv/Zzn5c5qVeVR5ZOxS0ahKapebZWU14grvVJmlZzofOZW1VFrNVvxROnSIYF4pA8NYOGzkmVqlM5BonhOGrUqNx6IZxvHA1sdTT08WqYTCQc/3NQTMAJB8UqlR0U4GZBkfLwEYFWenWVzNZ/ov3JMjC2pRByqD1LgMwE6P1PlbFj1LVzOkME+E5CCcdlDPsGqtGep+efmQpcepRTF9+tOLtCdX+cIWZvGS03xwzX9gKg82Xaw1axjMnvghrZ4hIb7JDFL5muFoH1UO8PnpthZaKu3tDzFZoel6EY5Jyx8vm9mPteZEVTToCdDjVr27dpQ6f87iOJlcQ+oNCZ+WuTABDLcYJa4HUCLR7YLGYWe2a+lXKqPM8d5wUFbH4bT+qc5mziO9FqKTJJGGl2qpOxga8jmFeXO7kLuZxSieCBX6uTR7ZVh4qqS8rmx0BmMaHA93lxapL/P7rP4632yfLsLostcH99MWwMXhdQhDZRQPJkmVDlImhWZunVBWfZU7SYsa9GSILeWJXEbXmqn6CPYLdT+dDSBXwBS6Ve2UH803HAjMGs5ZRA+kOBRBcqCt5XLbF5ZnOV8klxyKUqojFZwPYfrGY8931UNxgrJBLZX+AgymIrRipn+NzSdL8mq2nI1XS6B7Xb/puxTURryWHHQPEwTY64WOOYQEUafAGfN4luHcJHwT9IXK5xXkV2EwrmDdv8XNZ3TT2p6TeWDUcE+CnyzXplqlAyUCQ/6p+7Vmq81owY0AeV2HiDAhCOrJC7CjWvSz6ProgT//Hgz0ejUcsEsIBZPONvWyDeEmULOZPmLZmuopaaH5HgwpZySYqMocwXb1JXHc0h2QWZFATrfeXG53BKZvBn0Fbk23T3Enrq9cnHGFEOoV8zi1Hduzua9qpmKarE3wpGtF0cPlm4Cb9Dk4pMJ4CepnRgH2UTb3XRgMlmjd4lrIC1yVJscG47/IZLXjgtMwnlm3E5yBwTHer00fBIWRaFiZRBnJa3UqWT6phUnHYGjObEyiIhUuZTBtOcuE4aZa5bvjIQbcR1mCGzC6c5QQaNvApQIw8+kwprTaHLuUqJZnyeiXYKyL31hzkZGbJw/MHpQx/DTkNXfc79+H2G9oxu6MFr2CfBbdJKuahxZ2o2TyoFb7umbqY4wC2jrmlYGIyyIbOrPd9vns+ibMZmLrCBYGy15cKaSiqirroG/RxHjz9WkW7raWXVZdhJY56gLVIYT+m24tu/766jIPv66ZEaS9waOcZB/GTEWUiZldf6svRpasYKOvw4S42FU+qsVWm+pwHZSTehHXwgI1NBrY9zUTSoyOPcsin1ZXcKhym2TKHzCfDjGYl3RAM4qqZVrhv4fp03bypsA71ZFbtwpAJgm9yeACTNUe7gjaQ+gpjFRSTyqN01gcTEHgEow+6FCrlEmOQ9vGH2op2CRV6w7BgLOKwnOTtWa8dDErLs07BENxkY4nWrpt1xeeuANjUtVwuAPDyAXH+FJCHaYW7kmBY9ywuh6ycQuGSv/B8VHueasrPMAgb/bGXYPB7CseLV5JJKdgLbcnMFyDoV3yaFD+zrLM4vtXF52D0QVZ3PuNpSyEkncveLgGc+2YWXK176bvc+s9rsIwOaNMzLY+uyrtx9OdhYHr6Ox1fa+8v8weNOgsjF7ksxRi0+OOSfvha2dhGB0wwY3wi91Q5T9fx+zRu6TuwmgpRpdyDM+onGa7Jxc7DUNrMfrwCKd/Jhmdgfh3wuAWn0wPq6pzqWLiyRFfp2H0uUel9FrzdB3pZZoGMJ/9PgD9MtBNNfnUZrTgvviwYOyXZn7A0Mb78cOvnGB/Cn4TDF+AActJXnir5haG83Xt8O3TnrU5oylYWjbUzIuT5WaaBZO82RuGbWAwL47CfSOYp2Z/lZ8w41ksxIe/EISOIUBJlR/NYkv/RZhXmiAYc2YT67ZfX464a6Pt+zMs6i3NCvNLNvOSAIx+12Exa/Fq4RswoJyhdgR/DYPldJvX2N+AwQpsvfgADOe99FcnbpO3YOCm/Piqa37tmWgz9PZMxzCMRi9KFjxUDcL0M5EAM6WjtO268+YXT4G3KcrZn33NiTqc8/bflPAuDJ5RiNPoj75DA3LSolE2dnf725qhQxitB/P2YYyS7NYj87ZmzCGFP4GRJra2/XaRd2GcEg/jqngYV8XDuCoexlXxMK6Kh3FVPIyr4mFcFQ/jqngYV8XDuCoexlXxMK6Kh3FVPIyr4mFcFQ/jqngYV8XDuCoexlXxMK6Kh3FVPIyr8p+D+QeyrHNPnDSgugAAAABJRU5ErkJggg=="
+            alt=""
+          />
+          <div id="right-nav">
+            <button>Book a Demo</button>
+            <button><i class="ri-menu-fill"></i></button>
+          </div>
+        </nav>
+
+          <div id="bottom-page">
+            <h1>
+              Experience Real <br />
+              Estate Agility
+            </h1>
+          </div>
+
+          <div class="last-page">
+            <h4>
+              Create a digital twin of your existing building <br />
+              and release the potential of web3 .
+            </h4>
+            <button>Learn More</button>
+          </div>
+
+        <video
+          src="https://thisismagma.com/wp-content/themes/magma/assets/home/hero/1.mp4?2"
+          autoplay
+          loop
+          muted
+        ></video>
+      </div>
+      <div id="page2">
+        <h2>CERTIFY YOUR BUILDING AS A DIGITAL TWIN TOKEN (DTT)</h2>
+        <h1>
+          The Digital Twin Token is a unique digital asset backed by property
+          data. Magma combines your building’s components and systems essential
+          information into a DTT.
+        </h1>
+      </div>
+      <div id="page3">
+        <canvas></canvas>
+      </div>
+      <div data-scroll data-scroll-speed="-1" id="page4">
+        <h3>CONNECT THE BUILDING'S TWIN TO YOUR STAKEHOLDERS</h3>
+        <h1>
+          Users connect directly to the DTT without any intermediaries. As
+          Stakeholder, they have the power to upload and verify information that
+          enriches the Digital Twin Token. A Stakeholder's ability to access
+          validated-data to perform tasks depends on their specific role.
+        </h1>
+      </div>
+      <div data-scroll data-scroll-speed="-1" id="page5">
+        <canvas></canvas>
+      </div>
+      <div data-scroll data-scroll-speed="-4" id="page6">
+        <h3>INCREASE YOUR DIGITAL TWIN TOKEN’S VALUE</h3>
+        <h1>
+          DTT data increases the value of your digital asset by lowering
+          operational costs, improving energy use, assisting commercialization,
+          and boosting the liquidity of your building.
+        </h1>
+      </div>
+      <div id="page7">
+        <div class="page7-circle">
+          <div class="page7-circle2"></div>
+        </div>
+
+        <canvas></canvas>
+      </div>
+      <div id="page8">
+        <div class="page8-inner">
+          <h2>Magma DTT®️</h2>
+          <button>LEARN MORE</button>
+        </div>
+        <video
+          src="https://thisismagma.com/wp-content/themes/magma/assets/home/glass/1.webm?2"
+          autoplay
+          loop
+          muted
+        ></video>
+      </div>
+      <div id="page9">
+        <div class="right">
+          <h1>
+            What is <br />
+            Magma?
+          </h1>
+        </div>
+        <div class="left">
+          <img
+            src="https://thisismagma.com/wp-content/uploads/2023/04/magma.wp2.cubdev.com-home-1.jpeg"
+            alt=""
+          />
+        </div>
+      </div>
+      <div id="page10">
+        <div class="box10">
+          <h1>The Future of Real Estate Starts Here</h1>
+          <h3>
+            Magma is reshaping the real estate landscape through the power of
+            blockchain, AI, and decentralized infrastructure. At the heart of
+            our platform is the Digital Twin Token (DTT®️), a groundbreaking
+            digital asset backed by property data, unlocking unprecedented
+            levels of transparency, efficiency, and sustainability.
+          </h3>
+          <h1>Transforming the World’s Largest Asset Class</h1>
+          <h3>
+            Real estate, the world’s largest asset class with over $300 trillion
+            in value, has long faced challenges—data asymmetry, inefficiencies,
+            and environmental impact. Magma solves these problems by digitizing
+            buildings into dynamic assets, integrating essential property data
+            with AI-driven insights and autonomous management tools.
+          </h3>
+          <h1>Innovating Real Estate with Digital Twins & Blockchain</h1>
+          <h3>
+            Magma uses blockchain technology to record essential data, which
+            enables transparent, traceable, and immutable streams of information
+            to be readily accessible to its users. Magma smart contracts are
+            built with this blockchain data to expedite tasks like requests for
+            proposals, lease agreements, and services arrangements.
+          </h3>
+        </div>
+      </div>
+      <div id="page11">
+        <h1>Recent blog</h1>
+        <div class="div">
+          <div class="right1">
+            <img
+              src="https://thisismagma.com/wp-content/uploads/2025/08/thisismagma.com-building-trust-in-tokenized-assets-what-magma-learned-from-rwa-history-whatsapp-image-2025-08-06-at-1.25.30-pm.jpeg"
+              alt=""
+            />
+          </div>
+          <div class="left1">
+            <h4>LEARN ABOUT MAGMA / AUG 07,2025</h4>
+            <p>
+              Building Trust in Tokenized Assets: What Magma Learned <br />from
+              RWA History
+            </p>
+          </div>
+        </div>
+
+        <div class="div">
+          <div class="right2">
+            <img
+              src="https://thisismagma.com/wp-content/uploads/2025/04/thisismagma.com-rewriting-real-estate-zoniqx-and-magma-power-the-new-digital-asset-frontier-magma-zoniqx-partnership-scaled.jpg"
+              alt=""
+            />
+          </div>
+          <div class="left2">
+            <h4>ANNOUNCEMENTS / APRIL 07,2025</h4>
+            <p>
+              Rewriting Real Estate: Zoniqx and Magma Power the New<br />
+              Digital Asset Frontier
+            </p>
+          </div>
+        </div>
+        <div class="div">
+          <div class="right3">
+            <img
+              src="https://thisismagma.com/wp-content/uploads/2025/01/thisismagma.com-digital-twins-meet-blockchain-magmas-3d-viewer-is-live-screenshot-2025-01-30-at-08.32.08.png"
+              alt=""
+            />
+          </div>
+          <div class="left3">
+            <h4>ANNOUNCEMENTS / JAN 30,2025</h4>
+            <p>digital Twins Meet Blockchain: Magma's 3D Viewer is Live</p>
+          </div>
+        </div>
+      </div>
+      <div id="page12">
+        <div class="page12-1">
+          <h1>Featured In</h1>
+          <p>
+            Thrilled to have been featured in several prominent media<br />
+            outlets and leading professionals across the world’s best<br />real
+            estate and web3 institutions.
+          </p>
+        </div>
+      </div>
+      <div id="page13">
+        <h1>Become an <br />early adopter</h1>
+        <button>BOOK A DEMO</button>
+      </div>
+      <div id="page14">
+        <div class="page14-inner">
+          <h1>Twitter</h1>
+          <i class="ri-arrow-right-up-line"></i>
+          <div class="center14"></div>
+        </div>
+        <div class="page14-inner">
+          <h1>LinkedIn</h1>
+          <i class="ri-arrow-right-up-line"></i>
+          <div class="center14"></div>
+        </div>
+        <div class="page14-inner">
+          <h1>Instagram</h1>
+          <i class="ri-arrow-right-up-line"></i>
+          <div class="center14"></div>
+        </div>
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.js"></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"
+      integrity="sha512-NcZdtrT77bJr4STcmsGAESr06BYGE8woZdSdEgqnpyqac7sugNO+Tr4bGwGF3MsnEkGKhU2KL2xh6Ec+BqsaHA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"
+      integrity="sha512-P2IDYZfqSwjcSjX0BKeNhwRUH8zRPGlgcWl5n6gBLzdi4Y5/0O4zaXrtO4K9TZK6Hn1BenYpKowuCavNandERg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+</html>
